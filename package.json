@@ -77,8 +77,8 @@
   },
   "devDependencies": {
     "@sequencemedia/eslint-config-standard": "0.4.0",
-    "@sequencemedia/eslint-config-typescript": "0.2.9",
-    "@sequencemedia/hooks": "^1.1.158",
+    "@sequencemedia/eslint-config-typescript": "0.2.10",
+    "@sequencemedia/hooks": "^1.1.159",
     "cbor-sync": "^1.0.4",
     "chai": "^6.3.0",
     "eslint": "10.15.0",
