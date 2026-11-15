@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/session-file-store",
-  "version": "0.0.31",
+  "version": "0.0.32",
   "description": "For storing sessions on the file system",
   "keywords": [
     "session",
