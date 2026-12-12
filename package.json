@@ -76,9 +76,9 @@
     "write-file-atomic": "^8.0.0"
   },
   "devDependencies": {
-    "@sequencemedia/eslint-config-standard": "0.4.13",
-    "@sequencemedia/eslint-config-typescript": "0.2.29",
-    "@sequencemedia/hooks": "^1.1.180",
+    "@sequencemedia/eslint-config-standard": "0.4.14",
+    "@sequencemedia/eslint-config-typescript": "0.2.30",
+    "@sequencemedia/hooks": "^1.1.181",
     "cbor-sync": "^1.0.4",
     "chai": "^6.3.0",
     "eslint": "10.17.0",
